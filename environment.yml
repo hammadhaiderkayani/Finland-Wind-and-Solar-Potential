@@ -1,0 +1,19 @@
+name: finland-potential
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - atlite
+  - rasterio
+  - geopandas
+  - cartopy
+  - matplotlib
+  - numpy
+  - pandas
+  - xarray
+  - jupyterlab
+  - requests
+  - libgdal-netcdf
+  - pip
+  - pip:
+      - "cdsapi>=0.7.7"
