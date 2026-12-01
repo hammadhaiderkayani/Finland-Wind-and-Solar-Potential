@@ -115,12 +115,6 @@ environment.yml                 software environment
 ```
 The `data/` folder (ERA5, CORINE, Natura2000; several GB) is not included. See below.
 
-## How to run
-1. `conda env create -f environment.yml`, then `conda activate finland-potential`.
-2. Free Copernicus CDS account; put your key in `~/.cdsapirc` (never commit it) and accept the ERA5 terms.
-3. Download CORINE and Natura2000 (links above) into `data/` (file names as in `notebooks/common.py`).
-4. Run the notebooks in order (Kernel → Restart and Run All Cells): `00`, `01`, `02`, `03`.
-   All paths and assumptions (land rules, densities, turbine, panel tilt, load) are in `notebooks/common.py`.
 
 ## Acknowledgements
 Built with [atlite](https://atlite.readthedocs.io). The land-eligibility and weather-to-power workflow follows the open atlite documentation and examples.
