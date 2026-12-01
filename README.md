@@ -113,8 +113,6 @@ figures/                        figures saved by the notebooks
 results/                        hourly wind and solar potential (MW), capacity factors, eligibility shares
 environment.yml                 software environment
 ```
-The `data/` folder (ERA5, CORINE, Natura2000; several GB) is not included. See below.
-
 
 ## Acknowledgements
 Built with [atlite](https://atlite.readthedocs.io). The land-eligibility and weather-to-power workflow follows the open atlite documentation and examples.
